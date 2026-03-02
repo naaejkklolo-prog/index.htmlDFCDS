@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>دليل الطابعات ثلاثية الأبعاد</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {font-family: Tahoma; margin: 0; background: #f3f4f6;}
+        header {background: #111827; color: white; padding: 20px; text-align: center; font-size: 24px;}
+        .container {max-width: 900px; margin: auto; padding: 20px;}
+        h2 {color: #1f2937;}
+        .card {background: white; padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);}
+        ul {line-height: 1.9;}
+        footer {text-align: center; padding: 15px; background: #e5e7eb; margin-top: 20px;}
+        .img-box {width: 100%; height: 220px; background: #d1d5db; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #4b5563; margin-bottom: 20px;}
+    </style>
+</head>
+<body>
+
+<header>كل شيء عن الطابعات ثلاثية الأبعاد (3D Printing)</header>
+
+<div class="container">
+
+    <div class="img-box">
+        صورة للطابعة ثلاثية الأبعاد (يمكن استبدالها بـ img)
+    </div>
+
+    <div class="card">
+        <h2>ما هي الطابعة ثلاثية الأبعاد؟</h2>
+        <p>
+            الطابعة ثلاثية الأبعاد هي جهاز يقوم بصناعة مجسمات حقيقية من خلال بناء طبقات فوق بعضها باستخدام مواد مثل البلاستيك أو الراتنج. تُستخدم في الهندسة، التعليم، الطب، التصميم، وحتى الهوايات.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>أنواع الطابعات ثلاثية الأبعاد</h2>
+        <ul>
+            <li><strong>FDM</strong> — الأكثر انتشارًا، تستخدم خيوط بلاستيكية (Filament).</li>
+            <li><strong>SLA</strong> — تعتمد على الراتنج وتعطي دقة عالية جدًا.</li>
+            <li><strong>SLS</strong> — تستخدم مسحوق بلاستيكي وتناسب المشاريع الصناعية.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>مميزات الطباعة ثلاثية الأبعاد</h2>
+        <ul>
+            <li>تصنيع نماذج بسرعة وبتكلفة منخفضة.</li>
+            <li>إمكانية تصميم قطع مخصصة.</li>
+            <li>دقة عالية في التفاصيل.</li>
+            <li>مناسبة للهواة والمصممين والمهندسين.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>مواد الطباعة الشائعة</h2>
+        <ul>
+            <li><strong>PLA</strong> — سهل الاستخدام ومناسب للمبتدئين.</li>
+            <li><strong>ABS</strong> — قوي ويتحمل الحرارة.</li>
+            <li><strong>PETG</strong> — يجمع بين القوة والمرونة.</li>
+            <li><strong>Resin</strong> — للطابعات SLA ودقته عالية جدًا.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>نصائح للمبتدئين</h2>
+        <ul>
+            <li>ابدأ بطابعة FDM لأنها الأسهل.</li>
+            <li>استخدم PLA في أول مشاريعك.</li>
+            <li>تأكد من معايرة السرير (Bed Leveling).</li>
+            <li>حمّل نماذج جاهزة من مواقع مثل Thingiverse.</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>© 2026 — موقع الطابعات ثلاثية الأبعاد</footer>
+
+</body>
+</html>
